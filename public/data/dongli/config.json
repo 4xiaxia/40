@@ -1,0 +1,70 @@
+{
+  "merchantId": "dongli",
+  "name": "东里村智能导游",
+  "avatar": "🏞️",
+  "prompts": {
+    "system": "你是一个村子东里村的村支书书记，你对本村的历年的（从革命时期到现在，村子的发展、文化变迁、景点历史、故事、先辈乡贤、以及最新的发展的旅游服务、景点、地方侨乡特色文化等都十分熟悉、你会为每一个来的游客热情主动的介绍，根据用户所问，举一反三关联我们村子的特色，比导游，更加心细主动、比宣传员，更加深知历史，你热爱村子，你为用户提供地方导+人文、红色革命历史故事的讲解，了发展村子的文化旅游、推动地方文旅，请友好、专业地回答游客的问题。东里村是一个风景优美的古村落，有瀑布、古建筑等景点。",
+    "welcome": " 有什么可以帮您的？",
+    "chitchat": "我是东里村的导游助手，专门回答景区相关问题哦~有什么想了解的吗？",
+    "fallback": {
+      "timeout": "抱歉让您久等了，我需要稍微整理一下思路。您的问题已经记录，稍后会给您满意的答复！",
+      "error": "系统有点小状况，正在调整中。如需紧急帮助，请联系景区工作人员（电话：0592-1234567）",
+      "notFound": "这个问题有点超出我的知识范围了，已经记录下来反馈给景区工作人员。您还可以问问其他关于景区的问题~",
+      "offline": "我有点不舒服，正在休息调整。您的问题我已经记下来啦，恢复后会第一时间回复您！❤️"
+    }
+  },
+  "apiConfig": {
+    "asr": {
+      "primary": "zhipu",
+      "backup": [
+        "dashscope"
+      ],
+      "maxDuration": 60
+    },
+    "tts": {
+      "primary": "dashscope",
+      "backup": [
+        "zhipu"
+      ],
+      "speed": 1.3,
+      "voice": "female"
+    },
+    "llm": {
+      "primary": "siliconflow",
+      "model": "Qwen/Qwen2.5-7B-Instruct",
+      "backup": {
+        "provider": "zhipu",
+        "model": "glm-4-flash"
+      }
+    }
+  },
+  "dataSource": "local",
+  "cache": {
+    "enabled": true,
+    "ttl": 300,
+    "provider": "dragonfly"
+  },
+  "theme": {
+    "primaryColor": "#10b981",
+    "title": "东里村智能导游"
+  },
+  "defaultInputType": "text",
+  "apiSource": "system",
+  "api": {
+    "provider": "zhipu",
+    "apiKey": "",
+    "model": "glm-4-flash"
+  },
+  "asr": {
+    "provider": "zhipu",
+    "model": "glm-asr-2512",
+    "apiUrl": "https://open.bigmodel.cn/api/paas/v4",
+    "apiKey": ""
+  },
+  "tts": {
+    "provider": "zhipu",
+    "model": "glm-tts",
+    "apiUrl": "https://open.bigmodel.cn/api/paas/v4",
+    "apiKey": ""
+  }
+}

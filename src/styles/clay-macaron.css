@@ -1,0 +1,118 @@
+/* 🧁 Clay-Macaron Design System by Antigravity & Xiaxia */
+
+:root {
+  --m-pink: #ffdae9;
+  --m-blue: #d0f4ff;
+  --m-purple: #e8d8ff;
+  --m-yellow: #fff9c4;
+  --m-mint: #d4f7e7;
+  --clay-white: #ffffff;
+  --text-soft: #6d7a8d;
+}
+
+/* ✨ 全局背景：夢幻漸變 */
+.macaron-theme {
+  background: linear-gradient(135deg, #fdfcfb 0%, #e2d1c3 100%);
+  min-height: 100vh;
+  font-family: "Outfit", "Quicksand", sans-serif;
+}
+
+/* 🍮 粘土氣泡核心樣式 */
+.clay-chat-card {
+  background: var(--clay-white);
+  border-radius: 30px;
+  box-shadow:
+    8px 8px 16px rgba(0, 0, 0, 0.05),
+    inset -6px -6px 12px rgba(0, 0, 0, 0.05),
+    inset 8px 8px 12px rgba(255, 255, 255, 0.8);
+  border: none;
+  transition: all 0.3s ease;
+}
+
+/* 🍬 用戶氣泡 - 櫻花粉 */
+.bubble-user {
+  background-color: var(--m-pink) !important;
+  color: #7a4d5d !important;
+  border-radius: 25px 25px 5px 25px !important;
+  box-shadow:
+    0px 5px 10px rgba(255, 182, 193, 0.3),
+    inset 0px 8px 8px rgba(255, 255, 255, 0.5),
+    inset 0px -8px 8px rgba(186, 114, 126, 0.15) !important;
+}
+
+/* 🍦 助手氣泡 - 蘇打藍 */
+.bubble-assistant {
+  background-color: var(--m-blue) !important;
+  color: #4d6a7a !important;
+  border-radius: 25px 25px 25px 5px !important;
+  box-shadow:
+    0px 5px 10px rgba(176, 224, 230, 0.3),
+    inset 0px 8px 8px rgba(255, 255, 255, 0.6),
+    inset 0px -8px 8px rgba(114, 168, 186, 0.15) !important;
+}
+
+/* 🎢 Jello 抖動效果：夏夏最愛 */
+.jello-hover:hover {
+  animation: jello-horizontal 0.9s both;
+}
+
+@keyframes jello-horizontal {
+  0% {
+    transform: scale3d(1, 1, 1);
+  }
+  30% {
+    transform: scale3d(1.25, 0.75, 1);
+  }
+  40% {
+    transform: scale3d(0.75, 1.25, 1);
+  }
+  50% {
+    transform: scale3d(1.15, 0.85, 1);
+  }
+  65% {
+    transform: scale3d(0.95, 1.05, 1);
+  }
+  75% {
+    transform: scale3d(1.05, 0.95, 1);
+  }
+  100% {
+    transform: scale3d(1, 1, 1);
+  }
+}
+
+/* 🧶 液態球球 Orb 容器 */
+.liquid-orb {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  position: relative;
+  background: linear-gradient(180deg, #ffbf48, #be4a1d);
+  box-shadow: 0 0 20px rgba(255, 191, 72, 0.5);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  transition: transform 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+.liquid-orb:active {
+  transform: scale(0.9);
+}
+
+/* 🧪 倉鼠加載器縮放 */
+.hamster-loader {
+  transform: scale(0.3);
+  opacity: 0.8;
+}
+
+/* 🎨 輸入框：培樂多風格 */
+.clay-input-container {
+  background: rgba(255, 255, 255, 0.7);
+  backdrop-filter: blur(10px);
+  border-radius: 40px;
+  padding: 8px 20px;
+  box-shadow:
+    inset 4px 4px 8px rgba(0, 0, 0, 0.05),
+    0px 10px 20px rgba(0, 0, 0, 0.02);
+  border: 4px solid #fff;
+}

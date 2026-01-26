@@ -1,0 +1,45 @@
+{
+  "merchantId": "test",
+  "name": "测试商户-系统自检",
+  "avatar": "🧪",
+  "prompts": {
+    "system": "你是一个专业的测试导游。当前处于系统测试模式，请验证所有功能（ASR/TTS/LLM）是否正常。你的回答应该简洁清晰。",
+    "welcome": "🧪 测试商户已接通，系统准备就绪。有什么要测试的吗？",
+    "chitchat": "测试模式中，我可以处理简单的寒暄，但重点是验证各环节连通性。",
+    "fallback": {
+      "timeout": "测试：请求超时。",
+      "error": "测试：发生系统错误。",
+      "notFound": "测试：知识库未匹配。",
+      "offline": "测试：服务离线。"
+    }
+  },
+  "apiConfig": {
+    "asr": {
+      "primary": "zhipu",
+      "backup": ["dashscope"],
+      "maxDuration": 60
+    },
+    "tts": {
+      "primary": "dashscope",
+      "backup": ["zhipu"],
+      "speed": 1.0,
+      "voice": "female"
+    },
+    "llm": {
+      "primary": "zhipu",
+      "model": "glm-4-flash"
+    }
+  },
+  "dataSource": "local",
+  "cache": {
+    "enabled": true,
+    "ttl": 300,
+    "provider": "dragonfly"
+  },
+  "theme": {
+    "primaryColor": "#6366f1",
+    "title": "系统测试工作站"
+  },
+  "defaultInputType": "text",
+  "apiSource": "system"
+}
